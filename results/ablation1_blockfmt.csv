@@ -1,0 +1,9 @@
+workload,mode,tensor,blocks,int4_pct,e2m1_pct,tie_pct,e2m1_strictly_better_pct,zero_block_pct,fmt_mismatch_pct
+CNN-digits,if4_midmax,activations,61446,14.2727,85.7273,44.4846,41.2427,7.03056,16.0916
+CNN-digits,if4_midmax,weights,76,10.5263,89.4737,13.1579,76.3158,,
+CNN-digits,if4,activations,61446,57.7841,42.2159,27.4404,14.7756,7.03056,49.3875
+CNN-digits,if4,weights,76,43.4211,56.5789,22.3684,34.2105,,
+stories260K,if4_midmax,activations,70656,3.11085,96.8892,3.58639,93.3028,0,9.32308
+stories260K,if4_midmax,weights,8304,6.46676,93.5332,4.14258,89.3907,,
+stories260K,if4,activations,70656,23.9329,76.0671,9.22781,66.8393,0,45.7822
+stories260K,if4,weights,8304,40.0409,59.9591,13.3309,46.6281,,

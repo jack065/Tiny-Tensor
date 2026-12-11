@@ -1,0 +1,12 @@
+section,schedule,n_gemms,n_corner_cases,n_random,max_abs_err,gemms_with_error,acc24_saturation_events,bit_errors,transaction_level_xchecks,result,pe_config,M,K,N,tile2_load_w,tile2_load_a,tile2_compute,tile2_drain,tile2_total,weight_tile_loads,partials_per_output,tile1_slice_cycles,tile3_recomb_cycles,note,tile2_vs_int4_1slot,tile2_vs_int4_same_config,tile2_ms_at_18MHz
+verification,"naive 4-pass, 4 partials",1000,12,988,0,0,0,0,12,PASS,,,,,,,,,,,,,,,,,
+verification,"HL+LH merged, 3 partials",1000,12,988,0,0,0,0,12,PASS,,,,,,,,,,,,,,,,,
+verification,"dual-bank slab, 32 partials",1000,12,988,0,0,0,0,12,PASS,,,,,,,,,,,,,,,,,
+verification,"W_hi/W_lo+RERUN, 48 partials",1000,12,988,0,0,0,0,12,PASS,,,,,,,,,,,,,,,,,
+cycles,INT4 single pass (OS),,,,,,,,,,1-slot,64,64,64,294912,98304,65536,19456,478208,16384,1,0,0,"4-bit operands, not exact INT8",1,1,26.5671
+cycles,INT4 single pass (WS),,,,,,,,,,2-slot,64,64,64,4608,98304,65536,155648,324096,256,8,0,0,"4-bit operands, not exact INT8",0.67773,1,18.0053
+cycles,Ozaki naive 4-pass (OS),,,,,,,,,,1-slot,64,64,64,1179648,393216,262144,77824,1912832,65536,4,32768,135168,each limb tile reloaded per chunk; one drain per pass,4,4,106.268
+cycles,"Ozaki HL+LH merged, 3 acc (OS)",,,,,,,,,,1-slot,64,64,64,1179648,393216,262144,58368,1893376,65536,3,32768,110592,each limb tile reloaded per chunk; one drain per pass,3.95931,3.95931,105.188
+cycles,Ozaki weight-stationary 1-chunk (WS),,,,,,,,,,1-slot,64,64,64,18432,393216,262144,1245184,1918976,1024,64,32768,1.60973e+06,weights reused across columns; one drain per chunk,4.01285,4.01285,106.61
+cycles,Ozaki dual-bank 2-chunk slab (WS),,,,,,,,,,2-slot,64,64,64,18432,393216,262144,622592,1296384,1024,32,32768,823296,two resident chunk tiles per column; one drain per 2 chunks,2.71092,4,72.0213
+cycles,Ozaki dual-bank W_hi/W_lo + RERUN_ACT_BUF,,,,,,,,,,2-slot,64,64,64,9216,262144,262144,933888,1467392,512,48,32768,1.21651e+06,single accumulator set forces 3 drains per chunk,3.06852,4.52765,81.5218

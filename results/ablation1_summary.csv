@@ -1,0 +1,15 @@
+workload,mode,mode_label,top1_acc_pct,delta_acc_pp,mean_qsnr_out_db,mean_qsnr_act_db,n_test,logit_cosine,logit_mse,top1_agree_pct,ppl,delta_ppl,n_tokens,source
+CNN-digits,fp32,FP32 (reference),97.7737,0,inf,inf,539,,,,,,,
+CNN-digits,int8,INT8 staging (Tile 1 input),97.7737,0,43.2075,47.0356,539,,,,,,,
+CNN-digits,mxfp4,"MXFP4 (OCP, midmax=0)",86.8275,-10.9462,10.5182,16.5732,539,,,,,,,
+CNN-digits,mxfp4_midmax,MXFP4 + Midmax,94.2486,-3.52505,16.5581,20.259,539,,,,,,,
+CNN-digits,int4,INT4 (midmax=0),94.9907,-2.78293,16.5838,20.6216,539,,,,,,,
+CNN-digits,if4,IF4 (midmax=0),96.475,-1.2987,15.9643,20.3708,539,,,,,,,
+CNN-digits,if4_midmax,IF4 + Midmax,95.9184,-1.85529,16.8579,20.6268,539,,,,,,,
+stories260K,fp32,FP32 (reference),,,inf,inf,,1,0,100,3.7536,0,768,"stories260K.bin (karpathy/tinyllamas, real trained weights)"
+stories260K,int8,INT8 staging (Tile 1 input),,,35.0568,42.1491,,0.999919,0.0180388,98.0469,3.76609,0.0124873,768,"stories260K.bin (karpathy/tinyllamas, real trained weights)"
+stories260K,mxfp4,"MXFP4 (OCP, midmax=0)",,,10.4212,16.4431,,0.981575,4.65723,62.3698,6.78006,3.02646,768,"stories260K.bin (karpathy/tinyllamas, real trained weights)"
+stories260K,mxfp4_midmax,MXFP4 + Midmax,,,11.494,18.4325,,0.984032,4.1829,67.3177,6.18328,2.42968,768,"stories260K.bin (karpathy/tinyllamas, real trained weights)"
+stories260K,int4,INT4 (midmax=0),,,11.7043,18.0359,,0.983812,3.99947,63.9323,6.27652,2.52292,768,"stories260K.bin (karpathy/tinyllamas, real trained weights)"
+stories260K,if4,IF4 (midmax=0),,,11.6539,17.3674,,0.984722,3.8027,68.8802,6.1802,2.4266,768,"stories260K.bin (karpathy/tinyllamas, real trained weights)"
+stories260K,if4_midmax,IF4 + Midmax,,,11.4833,18.4763,,0.980971,4.32961,66.276,6.20921,2.45561,768,"stories260K.bin (karpathy/tinyllamas, real trained weights)"

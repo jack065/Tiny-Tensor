@@ -1,0 +1,6 @@
+.venv/
+__pycache__/
+data/
+rtl_check/build/
+rtl_check/rtl_check/
+*.pyc

@@ -1,0 +1,11 @@
+{
+  "seed": 42,
+  "llm_source": "stories260K.bin (karpathy/tinyllamas, real trained weights)",
+  "self_check": {
+    "tile1_vs_repo_golden": "exhaustive 256 inputs x 6 shifts and 128 absmax x 2 midmax; 2000 random blocks x {e2m1,int4} x {midmax 0,1} + Ozaki limbs: PASS",
+    "tile2_vs_repo_golden": "3000 random tiles (random format of 5, 1-8 vectors): PASS",
+    "tile3_vs_repo_golden": "3000 random operand pairs through SILU and EW_MUL (random shift each): PASS"
+  },
+  "runtime_s": 71.5,
+  "numpy": "2.5.5"
+}

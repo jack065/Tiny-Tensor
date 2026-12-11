@@ -1,0 +1,12 @@
+{
+  "rp2040_mhz": 125.0,
+  "cyc_int": 2,
+  "cyc_mac": 3,
+  "cyc_div": 12,
+  "cyc_exp": 20,
+  "cyc_rsqrt": 60,
+  "flash_mb_s": 20.0,
+  "tmux_us": 1000.0,
+  "tmux_us_fast": 20.0,
+  "llm_ctx": 64
+}

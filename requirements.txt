@@ -1,0 +1,4 @@
+numpy>=2.0
+matplotlib>=3.8
+scikit-learn>=1.4      # load_digits dataset only
+cocotb==2.1.0          # rtl_check/ only (also needs Icarus Verilog on PATH)

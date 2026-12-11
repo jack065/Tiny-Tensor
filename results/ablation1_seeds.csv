@@ -1,0 +1,71 @@
+seed,workload,mode,mode_label,top1_acc_pct,mean_qsnr_out_db,logit_cosine,ppl
+42,CNN-digits,fp32,FP32 (reference),97.7737,inf,,
+42,CNN-digits,int8,INT8 staging (Tile 1 input),97.7737,43.2075,,
+42,CNN-digits,mxfp4,"MXFP4 (OCP, midmax=0)",86.8275,10.5182,,
+42,CNN-digits,mxfp4_midmax,MXFP4 + Midmax,94.2486,16.5581,,
+42,CNN-digits,int4,INT4 (midmax=0),94.9907,16.5838,,
+42,CNN-digits,if4,IF4 (midmax=0),96.475,15.9643,,
+42,CNN-digits,if4_midmax,IF4 + Midmax,95.9184,16.8579,,
+42,stories260K,fp32,FP32 (reference),,inf,1,3.7536
+42,stories260K,int8,INT8 staging (Tile 1 input),,35.0568,0.999919,3.76609
+42,stories260K,mxfp4,"MXFP4 (OCP, midmax=0)",,10.4212,0.981575,6.78006
+42,stories260K,mxfp4_midmax,MXFP4 + Midmax,,11.494,0.984032,6.18328
+42,stories260K,int4,INT4 (midmax=0),,11.7043,0.983812,6.27652
+42,stories260K,if4,IF4 (midmax=0),,11.6539,0.984722,6.1802
+42,stories260K,if4_midmax,IF4 + Midmax,,11.4833,0.980971,6.20921
+43,CNN-digits,fp32,FP32 (reference),98.1447,inf,,
+43,CNN-digits,int8,INT8 staging (Tile 1 input),98.1447,41.8968,,
+43,CNN-digits,mxfp4,"MXFP4 (OCP, midmax=0)",94.2486,8.82946,,
+43,CNN-digits,mxfp4_midmax,MXFP4 + Midmax,95.9184,15.4224,,
+43,CNN-digits,int4,INT4 (midmax=0),96.1039,14.4712,,
+43,CNN-digits,if4,IF4 (midmax=0),96.2894,13.8374,,
+43,CNN-digits,if4_midmax,IF4 + Midmax,95.5473,15.4021,,
+43,stories260K,fp32,FP32 (reference),,inf,1,4.27794
+43,stories260K,int8,INT8 staging (Tile 1 input),,35.0195,0.999935,4.26663
+43,stories260K,mxfp4,"MXFP4 (OCP, midmax=0)",,10.3672,0.984225,7.61533
+43,stories260K,mxfp4_midmax,MXFP4 + Midmax,,11.541,0.985793,6.88983
+43,stories260K,int4,INT4 (midmax=0),,11.7351,0.987342,6.7127
+43,stories260K,if4,IF4 (midmax=0),,11.6319,0.987184,6.37481
+43,stories260K,if4_midmax,IF4 + Midmax,,11.5488,0.984657,6.59564
+44,CNN-digits,fp32,FP32 (reference),97.2171,inf,,
+44,CNN-digits,int8,INT8 staging (Tile 1 input),97.0315,42.3692,,
+44,CNN-digits,mxfp4,"MXFP4 (OCP, midmax=0)",88.3117,9.36175,,
+44,CNN-digits,mxfp4_midmax,MXFP4 + Midmax,95.1763,15.7726,,
+44,CNN-digits,int4,INT4 (midmax=0),96.2894,14.5365,,
+44,CNN-digits,if4,IF4 (midmax=0),94.9907,14.0284,,
+44,CNN-digits,if4_midmax,IF4 + Midmax,94.8052,16.1413,,
+44,stories260K,fp32,FP32 (reference),,inf,1,3.16618
+44,stories260K,int8,INT8 staging (Tile 1 input),,35.0304,0.999916,3.17923
+44,stories260K,mxfp4,"MXFP4 (OCP, midmax=0)",,10.3063,0.981476,6.25476
+44,stories260K,mxfp4_midmax,MXFP4 + Midmax,,11.4669,0.982666,5.72059
+44,stories260K,int4,INT4 (midmax=0),,11.706,0.984492,5.28294
+44,stories260K,if4,IF4 (midmax=0),,11.5842,0.984506,5.34891
+44,stories260K,if4_midmax,IF4 + Midmax,,11.493,0.98108,5.25713
+45,CNN-digits,fp32,FP32 (reference),98.1447,inf,,
+45,CNN-digits,int8,INT8 staging (Tile 1 input),97.9592,42.6098,,
+45,CNN-digits,mxfp4,"MXFP4 (OCP, midmax=0)",92.9499,9.14687,,
+45,CNN-digits,mxfp4_midmax,MXFP4 + Midmax,96.2894,17.4292,,
+45,CNN-digits,int4,INT4 (midmax=0),95.5473,15.8539,,
+45,CNN-digits,if4,IF4 (midmax=0),95.9184,15.2521,,
+45,CNN-digits,if4_midmax,IF4 + Midmax,96.475,17.8292,,
+45,stories260K,fp32,FP32 (reference),,inf,1,3.34386
+45,stories260K,int8,INT8 staging (Tile 1 input),,35.1513,0.999916,3.34577
+45,stories260K,mxfp4,"MXFP4 (OCP, midmax=0)",,10.3843,0.98103,6.1993
+45,stories260K,mxfp4_midmax,MXFP4 + Midmax,,11.5814,0.984537,5.5976
+45,stories260K,int4,INT4 (midmax=0),,11.6771,0.984298,5.32824
+45,stories260K,if4,IF4 (midmax=0),,11.667,0.985586,5.3424
+45,stories260K,if4_midmax,IF4 + Midmax,,11.5456,0.981817,5.21655
+46,CNN-digits,fp32,FP32 (reference),97.5881,inf,,
+46,CNN-digits,int8,INT8 staging (Tile 1 input),97.4026,41.7408,,
+46,CNN-digits,mxfp4,"MXFP4 (OCP, midmax=0)",87.7551,9.02331,,
+46,CNN-digits,mxfp4_midmax,MXFP4 + Midmax,94.0631,15.4997,,
+46,CNN-digits,int4,INT4 (midmax=0),93.692,14.9906,,
+46,CNN-digits,if4,IF4 (midmax=0),94.6197,14.7134,,
+46,CNN-digits,if4_midmax,IF4 + Midmax,94.0631,15.7937,,
+46,stories260K,fp32,FP32 (reference),,inf,1,3.35504
+46,stories260K,int8,INT8 staging (Tile 1 input),,35.1303,0.999922,3.36241
+46,stories260K,mxfp4,"MXFP4 (OCP, midmax=0)",,10.5158,0.981952,6.27263
+46,stories260K,mxfp4_midmax,MXFP4 + Midmax,,11.6051,0.983516,5.85238
+46,stories260K,int4,INT4 (midmax=0),,11.787,0.985175,5.54184
+46,stories260K,if4,IF4 (midmax=0),,11.7176,0.98524,5.36831
+46,stories260K,if4_midmax,IF4 + Midmax,,11.5839,0.982642,5.49692

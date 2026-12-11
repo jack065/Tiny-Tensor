@@ -1,0 +1,11 @@
+tile,trace,model_cycles,output_checks,expect,observed,result
+tile1,tile1_40blocks_ozaki,5112,1348,PASS,PASS,PASS
+tile2,oz_os_1slot_naive4,3144,192,PASS,PASS,PASS
+tile2,oz_os_1slot_merged,3030,144,PASS,PASS,PASS
+tile2,oz_ws_2slot_merged,2448,384,PASS,PASS,PASS
+tile2,oz_ws_1slot,3360,768,PASS,PASS,PASS
+tile2,oz_2slot_rerun,2424,576,PASS,PASS,PASS
+tile2,mxfp4_os_1slot_scaled,1934,105,PASS,PASS,PASS
+tile2,mxfp4_ws_2slot_scaled,1556,249,PASS,PASS,PASS
+tile3,tile3_ozaki_acc_and_ops,3460,236,PASS,PASS,PASS
+tile2,NEGATIVE_corrupted_byte,2448,384,FAIL,FAIL,PASS

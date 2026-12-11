@@ -1,0 +1,10 @@
+workload,pe_config,unit,load_weights,load_activations,compute,scale_drain,total_cycles,weight_tile_loads,drains,schedule_mix,compute_util_pct,speedup_x
+stories260K B=1 decode,1-slot,per token,291744,97248,64832,39444,493268,16208,2076,OSx36,13.1434,1
+stories260K B=1 decode,2-slot + RERUN,per token,291744,97248,64832,39444,493268,16208,2076,OSx36,13.1434,1
+stories260K B=8 prefill,1-slot,per 8 tokens,2333952,777984,518656,315552,3946144,129664,16608,OSx36,13.1434,1
+stories260K B=8 prefill,2-slot + RERUN,per 8 tokens,291744,777984,518656,1237888,2826272,16208,65152,WSx36,18.3512,1.39624
+CNN 3x3 im2col,1-slot,per image,22464,9504,6336,11058,49362,1248,582,OSx2 WSx1,12.8358,1
+CNN 3x3 im2col,2-slot + RERUN,per image,4320,9504,6336,15922,36082,240,838,OSx1 WSx2,17.56,1.36805
+Ozaki 64x64 INT8xINT8,1-slot,per GEMM,1179648,393216,262144,58368,1893376,65536,3072,OS-merged,13.8453,1
+Ozaki 64x64 INT8xINT8,2-slot + RERUN,per GEMM,18432,393216,262144,622592,1296384,1024,32768,WS-merged,20.2212,1.46051
+Ozaki 64x64 INT8xINT8,"2-slot, forced W_hi/W_lo+RERUN",per GEMM,9216,262144,262144,933888,1467392,512,49152,W_hi/W_lo+RERUN,17.8646,1.2903

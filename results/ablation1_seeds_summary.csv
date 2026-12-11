@@ -1,0 +1,15 @@
+workload,mode,mode_label,n_seeds,top1_acc_pct_mean,top1_acc_pct_std,mean_qsnr_out_db_mean,mean_qsnr_out_db_std,logit_cosine_mean,logit_cosine_std,ppl_mean,ppl_std
+CNN-digits,fp32,FP32 (reference),5,97.7737,0.393566,,,,,,
+CNN-digits,int8,INT8 staging (Tile 1 input),5,97.6623,0.446812,42.3648,0.587073,,,,
+CNN-digits,mxfp4,"MXFP4 (OCP, midmax=0)",5,90.0186,3.34312,9.37591,0.667151,,,,
+CNN-digits,mxfp4_midmax,MXFP4 + Midmax,5,95.1391,0.985226,16.1364,0.85099,,,,
+CNN-digits,int4,INT4 (midmax=0),5,95.3247,1.04458,15.2872,0.910974,,,,
+CNN-digits,if4,IF4 (midmax=0),5,95.6586,0.815061,14.7591,0.877634,,,,
+CNN-digits,if4_midmax,IF4 + Midmax,5,95.3618,0.946015,16.4049,0.959501,,,,
+stories260K,fp32,FP32 (reference),5,,,,,1,0,3.57933,0.445779
+stories260K,int8,INT8 staging (Tile 1 input),5,,,35.0777,0.0596817,0.999921,7.76771e-06,3.58403,0.438416
+stories260K,mxfp4,"MXFP4 (OCP, midmax=0)",5,,,10.399,0.0773815,0.982051,0.00125857,6.62441,0.601513
+stories260K,mxfp4_midmax,MXFP4 + Midmax,5,,,11.5377,0.0578669,0.984109,0.00116825,6.04874,0.518484
+stories260K,int4,INT4 (midmax=0),5,,,11.7219,0.0417544,0.985024,0.0013853,5.82845,0.634943
+stories260K,if4,IF4 (midmax=0),5,,,11.6509,0.0488101,0.985448,0.0010596,5.72293,0.511
+stories260K,if4_midmax,IF4 + Midmax,5,,,11.5309,0.0419843,0.982233,0.00151154,5.75509,0.615913
